@@ -1,0 +1,6 @@
+node_modules/
+dist/
+logs/
+.env
+openclaw.json
+package-lock.json
