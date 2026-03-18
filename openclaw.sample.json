@@ -1,0 +1,8 @@
+{
+  "channels": {
+    "telegram": {
+      "botToken": "YOUR_BOT_TOKEN_HERE",
+      "allowFrom": ["YOUR_CHAT_ID_HERE"]
+    }
+  }
+}
